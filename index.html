@@ -1,88 +1,220 @@
 <!DOCTYPE html>
-<html lang="sq">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Clocked - Dyqan E-Commerce</title>
+  <title>CLOCKED Store</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header class="site-header">
-    <a href="index.html" class="brand-logo">Clocked</a>
-    <nav class="nav-menu" aria-label="Navigimi kryesor">
-      <a href="#produktet" class="nav-link">Produktet</a>
-      <a href="#media" class="nav-link">Media</a>
-      <a href="#tabela" class="nav-link">Tabela</a>
-      <a href="products.html" class="nav-link">Katalogu</a>
-      <a href="https://www.samsung.com/us/computing/memory-storage/" target="_blank" rel="noopener" class="nav-link">Specifikime</a>
+  <div class="bar">Blue &amp; White Drop • Free shipping over €50</div>
+
+  <header class="header">
+    <a href="index.html" class="logo">CLOCKED</a>
+    <nav class="nav">
+      <a href="#s2" class="nav-link">Collections</a>
+      <a href="#s3" class="nav-link">Products</a>
+      <a href="#s4" class="nav-link">Stock</a>
+      <a href="#s5" class="nav-link">Contact Us</a>
     </nav>
   </header>
 
-  <main class="page-content">
-    <section id="produktet" class="hero-card">
-      <span class="badge">E-Commerce • Blue &amp; White</span>
-      <h1>Pjesë PC &amp; Harduer te Clocked</h1>
-      <p>
-        Porosit komponentë të testuar për performancë të lartë, me dërgesë të shpejtë dhe garanci të plotë.
-      </p>
-      <div class="hero-actions">
-        <a href="#tabela" class="btn-primary">Shiko Çmimet</a>
-        <a href="#media" class="btn-outline">Pamje &amp; Audio</a>
+  <main>
+    <!-- SECTION 1: HERO -->
+    <section id="s1" class="section1">
+      <div class="box hero-box">
+        <div class="hero-left">
+          <span class="pill">2026 STOREFRONT</span>
+          <h1>Clean Gear &amp; Everyday Essentials.</h1>
+          <p>Tech parts, desk gear, clothes, and daily carry in a blue and white store.</p>
+          <div class="hero-btns">
+            <a href="#s3" class="btn btn-white">Shop Products</a>
+            <a href="#s2" class="btn btn-outline">Collections</a>
+          </div>
+        </div>
+
+        <aside class="hero-card">
+          <span class="tag">Featured</span>
+          <h2>NVMe 1TB SSD</h2>
+          <p class="price">€89.00</p>
+          <p>Fast storage for quick boots and daily work.</p>
+          <a href="#s4" class="link">Check stock →</a>
+        </aside>
       </div>
     </section>
 
-    <section id="media" class="section-card">
-      <h2>Imazhe dhe Media</h2>
-      <div class="media-flex">
-        <img src="pc-build.jpg" alt="Konfigurim kompjuteri me ndriçim të kaltër dhe të bardhë" class="product-img">
-        <div class="audio-box">
-          <p class="audio-label">Prezantim audio i dyqanit:</p>
-          <audio controls>
-            <source src="intro.mp3" type="audio/mpeg">
-            Shfletuesi yt nuk e mbështet riprodhimin audio.
-          </audio>
+    <!-- SECTION 2: COLLECTIONS -->
+    <section id="s2" class="section2">
+      <div class="box">
+        <h2>Shop by Collection</h2>
+        <div class="cats">
+          <a href="#s3" class="cat-card">
+            <h3>Tech</h3>
+            <p>SSDs, cables, setup parts</p>
+          </a>
+          <a href="#s3" class="cat-card">
+            <h3>Desk</h3>
+            <p>Mats, stands, lighting</p>
+          </a>
+          <a href="#s3" class="cat-card">
+            <h3>Clothes</h3>
+            <p>Hoodies, tees, caps</p>
+          </a>
+          <a href="#s3" class="cat-card">
+            <h3>Carry</h3>
+            <p>Bottles, bags, pouches</p>
+          </a>
         </div>
       </div>
     </section>
 
-    <section id="tabela" class="section-card">
-      <h2>Tabela e Produkteve</h2>
-      <table class="price-table">
-        <thead>
-          <tr>
-            <th>Produkti</th>
-            <th>Kategoria</th>
-            <th>Çmimi</th>
-            <th>Gjendja</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Samsung 970 EVO Plus 1TB</td>
-            <td>SSD NVMe</td>
-            <td>€89</td>
-            <td>Në stok</td>
-          </tr>
-          <tr>
-            <td>DDR5 32GB (2x16GB) 6000MHz</td>
-            <td>RAM</td>
-            <td>€119</td>
-            <td>Në stok</td>
-          </tr>
-          <tr>
-            <td>RTX GPU Cooler Kit</td>
-            <td>Ftohje</td>
-            <td>€54</td>
-            <td>Porosi e shpejtë</td>
-          </tr>
-        </tbody>
-      </table>
+    <!-- SECTION 3: PRODUCTS -->
+    <section id="s3" class="section3">
+      <div class="box">
+        <h2>Trending Products</h2>
+        <div class="grid">
+          <article class="card">
+            <span class="tag">Tech</span>
+            <div class="row">
+              <h3>NVMe 1TB SSD</h3>
+              <span class="price">€89.00</span>
+            </div>
+            <p>Fast PCIe storage for quick boots and files.</p>
+            <a href="#s4" class="card-btn">See Details</a>
+          </article>
+
+          <article class="card">
+            <span class="tag">Desk</span>
+            <div class="row">
+              <h3>White Desk Mat</h3>
+              <span class="price">€34.00</span>
+            </div>
+            <p>White desk mat with blue stitched edges.</p>
+            <a href="#s4" class="card-btn">See Details</a>
+          </article>
+
+          <article class="card">
+            <span class="tag">Clothes</span>
+            <div class="row">
+              <h3>Cobalt Hoodie</h3>
+              <span class="price">€58.00</span>
+            </div>
+            <p>Heavy cotton hoodie in blue and white style.</p>
+            <a href="#s4" class="card-btn">See Details</a>
+          </article>
+
+          <article class="card">
+            <span class="tag">Carry</span>
+            <div class="row">
+              <h3>Steel Bottle</h3>
+              <span class="price">€26.00</span>
+            </div>
+            <p>Matte white insulated bottle with blue lid.</p>
+            <a href="#s4" class="card-btn">See Details</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: STOCK TABLE -->
+    <section id="s4" class="section4">
+      <div class="box">
+        <h2>Inventory &amp; Stock</h2>
+        <div class="table-wrap">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>Product</th>
+                <th>Collection</th>
+                <th>Price</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>NVMe 1TB SSD</td>
+                <td>Tech</td>
+                <td>€89.00</td>
+                <td><span class="status ok">In Stock</span></td>
+              </tr>
+              <tr>
+                <td>White Desk Mat</td>
+                <td>Desk</td>
+                <td>€34.00</td>
+                <td><span class="status ok">In Stock</span></td>
+              </tr>
+              <tr>
+                <td>Cobalt Hoodie</td>
+                <td>Clothes</td>
+                <td>€58.00</td>
+                <td><span class="status low">Low Stock</span></td>
+              </tr>
+              <tr>
+                <td>Steel Bottle</td>
+                <td>Carry</td>
+                <td>€26.00</td>
+                <td><span class="status ok">In Stock</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: CONTACT US INPUT TABLE -->
+    <section id="s5" class="section5">
+      <div class="box">
+        <h2>Contact Us</h2>
+        <form action="#" method="post" class="table-wrap">
+          <table class="contact-table">
+            <tbody>
+              <tr>
+                <th><label for="c-name">Full Name</label></th>
+                <td><input id="c-name" name="name" type="text" placeholder="Enter your name" required></td>
+              </tr>
+              <tr>
+                <th><label for="c-email">Email</label></th>
+                <td><input id="c-email" name="email" type="email" placeholder="you@example.com" required></td>
+              </tr>
+              <tr>
+                <th><label for="c-phone">Phone</label></th>
+                <td><input id="c-phone" name="phone" type="tel" placeholder="+383 44 000 000"></td>
+              </tr>
+              <tr>
+                <th><label for="c-topic">Topic</label></th>
+                <td><input id="c-topic" name="topic" type="text" placeholder="Order, product, or support"></td>
+              </tr>
+              <tr>
+                <th><label for="c-msg">Message</label></th>
+                <td><textarea id="c-msg" name="message" rows="3" placeholder="Write your message..." required></textarea></td>
+              </tr>
+              <tr>
+                <th>Send</th>
+                <td><button type="submit" class="submit-btn">Send Message</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </form>
+      </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <p>&copy; 2026 Clocked E-Commerce — Të gjitha të drejtat e rezervuara.</p>
+  <footer class="footer">
+    <div class="box footer-row">
+      <div>
+        <h3>CLOCKED</h3>
+        <p>Blue &amp; White Storefront • 65% Draft</p>
+      </div>
+      <div class="footer-links">
+        <a href="#s1">Top</a>
+        <a href="#s2">Collections</a>
+        <a href="#s3">Products</a>
+        <a href="#s4">Stock</a>
+        <a href="#s5">Contact Us</a>
+        <a href="https://www.shopify.com" target="_blank" rel="noopener noreferrer">Shopify</a>
+      </div>
+    </div>
   </footer>
 
 </body>
